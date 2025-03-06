@@ -1,9 +1,11 @@
 # Instalación paso a paso IntelliJ IDEA
 
+![1719230029637](https://github.com/user-attachments/assets/2233cec0-5505-4660-aa4b-2aaceb155104)
+
 Complementario al JDK, que debe de estar instalado antes que el IDE, una herramienta de este tipo es necesaria para cualquier cosa más compleja que el TP1. Esto es por la forma que tiene la Plataforma Java de organizarse.
 
 ## Descarga
-Pueden descargarlo de [este enlace](https://download.jetbrains.com/idea/ideaIC-2023.3.4.exe). No les recomiendo descargar las versiones de pago, que a pesar de estar disponibles a estudiantes, consumen más recursos en cuestiones que no les daremos uso. Además de que no les daremos soporte a quienes opten por utilizar otras herramientas (recuerden que somos muchos).
+Pueden descargarlo de [este enlace](https://download.jetbrains.com/idea/ideaIC-2024.3.3.exe). No les recomiendo descargar las versiones de pago, que a pesar de estar disponibles a estudiantes, consumen más recursos en cuestiones que no les daremos uso. Además de que no les daremos soporte a quienes opten por utilizar otras herramientas (recuerden que somos muchos).
 
 ## Instalador
 
