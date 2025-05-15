@@ -76,7 +76,7 @@ Aunque parece conveniente, el Singleton a menudo se considera un "anti-patrón" 
 **Estructura del Patrón Singleton:**
 
 Este diagrama muestra la estructura básica de un Singleton con inicialización perezosa.
-
+```plantuml
 @startuml
 class Singleton {
   - {static} uniqueInstance : Singleton
@@ -89,7 +89,7 @@ class Singleton {
 Singleton "1" -- Singleton : uniqueInstance
 
 @enduml
-
+```
 -   `uniqueInstance: Singleton`: Un atributo estático privado que mantiene la única instancia de la clase.
 
 -   `Singleton()`: Un constructor privado que impide la creación directa de instancias desde fuera de la clase.
@@ -102,6 +102,7 @@ Singleton "1" -- Singleton : uniqueInstance
 
 Este diagrama de secuencia muestra cómo múltiples clientes obtienen la misma instancia del Singleton.
 
+```plantuml
 @startuml
 actor Client1
 actor Client2
@@ -128,6 +129,7 @@ end
 Singleton --> Client2: Devolver uniqueInstance
 deactivate Singleton
 @enduml
+```
 
 -   `Client1` llama `getInstance()`. Como `uniqueInstance` es null, se crea la instancia.
 
